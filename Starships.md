@@ -24,7 +24,7 @@ Some ships (and components) can only be crafted on an orbital starship assembly 
 #### Solar dropship
 The solar dropship is a humble craft. It looks innocent enough but has the potential for glorious grief. This ship will allow you to transport vehicles across space. It cannot do warp on its own and it can't do much else than transport vehicles but that is more than enough. Get one or more of these loaded up with vehicles and whatnot, dock them into a solar carrier, get some people together and you have yourself a warp capable invasion force.
 
-Or go the other way and go on a ship stealing rampage. Bring some extra fuel and `launch` from a carrier. Next, `land` on the planet and go `hack` some vehicles. Fly them back to where your dropship is and `load` them into it. Then `launch` the dropship and `dock` with your carrier again. Fly of to the nearest chop shop and `chop` those vehicles up. You can do this with starships too but you'll need a __carrier__ for that.
+Or go the other way and go on a vehicle stealing expedition. Bring some extra fuel and `launch` from a carrier. Next, `land` on the planet and go `hack` some vehicles. Fly them back to where your dropship is and `load` them into it. Then `launch` the dropship and `dock` with your carrier again. Fly of to the nearest chop shop and `chop` those vehicles up. You can do this with starships too but you'll need a __carrier__ for that.
 
 Even without warp capability you can transport vehicles across the galaxy and the ship is quite speedy. It's also pretty easy to build so after getting yourself a miner you might wanna make one (or two) of these puppies.
 
