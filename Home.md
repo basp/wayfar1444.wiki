@@ -1,9 +1,8 @@
 Welcome to the wayfar1444 wiki!
 
-If you just stumbled in here, are new and wanna play the game, you might want to check out:
-* [Getting started](https://github.com/basp/wayfar1444/wiki/Getting-started)
+If you just stumbled in here, are new and wanna play the game, you might want to check out [Getting started](https://github.com/basp/wayfar1444/wiki/Getting-started).
 
-And:
+And also:
 * [The Official Wayfar1444 website](http://wayfar1444.com/index.php)
 * [The guides section on the official website](http://wayfar1444.com/index.php?page=display_item&item=35179)
 * [Averitti's guide](https://sites.google.com/site/accordingtomariah/) 
