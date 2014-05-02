@@ -1,6 +1,6 @@
 Welcome to the wayfar1444 wiki!
 
-Not much here yet but please stay tuned as we try to make it into something better.
+Not much here yet but please stay tuned as we furiously try to make it into something better.
 
 You probably wanna check out:
 * [The Official Wayfar1444 Website](http://wayfar1444.com/index.php)
