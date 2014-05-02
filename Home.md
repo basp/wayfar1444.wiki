@@ -6,7 +6,7 @@ If you just stumbled in here, are new and wanna play the game, you might want to
 * [Averitti's guide](https://sites.google.com/site/accordingtomariah/) 
 * [Wired's notes](http://www.softcon.com/wayfar/)
 
-And also [Getting started](https://github.com/basp/wayfar1444/wiki/Getting-started) of course.
+And also [getting started](https://github.com/basp/wayfar1444/wiki/Getting-started) of course.
 
 If you are already playing and want to contribute you'll need a http://github.com account to edit and create pages here.
 
