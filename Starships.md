@@ -7,7 +7,7 @@ Also, if you land at a starship complex that you are authorized on, you can `loa
 #### WARNING
 Make sure you really trust the controller (owner) of the starship complex if you decide to `load` your ship in there. If the owner decides to transfer control of the building to somebody else (or to the corp) then all ships inside will be transfered too. 
 
-So, don't be like me and move your personal fleet out of your complex before you transfer it to somebody else. The same thing is true for vehicles and garages and hangars. In fact, all transferable stuff inside the building will be transfered including any droids and what not.
+So, be careful and move your personal fleet out of your complex before you transfer it to somebody else. The same thing is true for vehicles and garages and hangars. In fact, all transferable stuff inside the building will be transfered including any droids and what not.
 
 ### Your first ship
 If you are reading this you might be wondering what ship to get? If you just wanna reroll for the student job you might go for a coffin but if you are serious about your first ship you should probably consider an asteroid miner. These ships are quite fast and currently have good scanning capability. They are very useful too: you can harvest asteroids, the precious prolium gas (with a gas harvesting module), salvage debris and even put a mining laser on it to blow up empty asteroids cluttering your scan and scare of pesky pirates. And even though you can outfit other starships for asteroid mining too, a specialized miner is faster.
