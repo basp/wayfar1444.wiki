@@ -6,4 +6,7 @@ You can also directly `page someplayer your message here`. If you really need so
 
 If you get no response, don't spam but try at another time with other players online. If someone is able to help you and sees your message you will most likely get some help.  
 
-Other nets you can turn `on` are `critternet`, `griefnet` and `comedynet`.
+Other nets you can turn `on` are `critternet`, `griefnet` and `comedynet`. You can view the chat `history` on these nets by `chatnet history` for example.
+
+#### Corpnet
+If you are in a corp you can use `corp your message here` to chat too. You can chat with your buddies this way but I'm sure they have told you about this already if you are in a corp. You can turn corpnet on and off by `corp on` and `corp off` and view history with `corp history`. However if you are in a corp and didn't know about this yet you should look at `corp` output more closely.
