@@ -31,6 +31,6 @@ Even without warp capability you can transport vehicles across the galaxy and th
 #### Solar carrier
 The solar carrier is a deceptively awesome ship. It has the potential to be warp capable and can transport other ships. You can also `dock` ships to the carrier in space. Or have buddies `dock` their ships. For this to work the person that is doing the docking needs to be authorized on the carrier. 
 
-Complementary, you can also fit a __tractor beam__ module onto this ship and pull ships into your hangar in space. For this to work you will need to have authorization on the ship that you're trying to pull in you can either just ask for authorization or use more shady methods like __hacking__. Also, you'll find that this ship is quite fast. However, you can't put a shield on it and you can't put weapons on it. So when when in danger remember to flee.
+Complementary, you can also fit a __tractor beam__ module onto this ship and pull ships into your hangar in space. For this to work you will need to have authorization on the ship that you're trying to pull in. Also, you'll find that this ship is quite fast. However, you can't put a shield on it and you can't put weapons on it. So when when in danger remember to flee.
 
 Make sure to get a warp module on it so you can transport stuff to other galaxies. Also, get a solar dropship and transport that to raid across many galaxies and steal vehicles everywhere.
