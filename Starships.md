@@ -9,4 +9,4 @@ So all in all, a miner is a decent first ship to built and it's not _that_ hard 
 A miner is cool but you'll need better ships. And lots of them. All of them are pretty interesting in their own right but a few stand out. 
 
 #### Solar carrier
-The solar carrier is a deceptively awesome ship. Unfortunately it can only be crafted on an orbital starship assembly station and with the stations setup as they currently are this means the only decent way of repairing it will be on the __amizeg__ platform in the __EXA__ system.
+The solar carrier is a deceptively awesome ship. Unfortunately it can only be crafted on an orbital starship assembly station and with the stations setup as they currently are this means the only decent way of repairing it will be on the __amizeg__ platform in the __EXA__ system. You __cannot__ repair it at __phedyne__ because there is no assembly station in the hangar. The only other way to repair is to stand (or sit) at the engineering console and wait for the repair ticks to flow in. Thanks to the recent buff this is doable too. You'll need the __starship engineering__ and __starship repair__ skills for it though.
