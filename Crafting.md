@@ -1,4 +1,4 @@
-Note: this section is about manual crafting, automated crafting and factories is explained elsewhere.
+Note: this section is about manual crafting.
 
 Sooner or later you probably have to do some crafting. Even if you are more combat oriented and don't care about crafting much you most likely will not be able to avoid it. If you are just starting out then you probably don't have much crafting tools. So after you found a decent place to settle you probably want to craft some additional crafting tools. Fortunately you are given a basic crafting tool and you can use this to _bootstrap_ yourself. The structure crafting tool and equipment crafting tool are probably the most useful at this point.
 
