@@ -5,12 +5,11 @@ Not much here yet but please stay tuned as we furiously try to make it into some
 If you just stumbled in here, are new and wanna play the game, you probably wanna check out:
 * [The Official Wayfar1444 website](http://wayfar1444.com/index.php)
 * [The guides section on the official website](http://wayfar1444.com/index.php?page=display_item&item=35179)
-* [Averitti's guide](https://sites.google.com/site/accordingtomariah/)
+* [Averitti's guide](https://sites.google.com/site/accordingtomariah/) (NOTE: this is becoming more obsolete as I'm transfering stuff over to this wiki).
 * [Vanity's guide](http://basp.github.io/2014/03/27/AI-opinionated-newbie-guide.html)
 * [Wired's notes](http://www.softcon.com/wayfar/)
 
 If you are already playing and want to contribute you'll need a http://github.com account to edit and create pages here.
-
 
 ### Pointers
 Below is a general overview of pointers/milestones that I recommend while you learn and progress in the game. Note that it is not intended that you do all these things on a single build, just spread them out over multiple rerolls. This is more or less intended as a general guideline for progression if you have no clue where to start or what to do next.
