@@ -4,3 +4,9 @@ Starships are awesome and obtaining one should be one of you primary goals. Ther
 If you are reading this you might be wondering what ship to get? If you just wanna reroll for the student job you might go for a coffin but if you are serious about your first ship you should probably consider an asteroid miner. These ships are quite fast and currently have good scanning capability. They are very useful too: you can harvest asteroids, the precious prolium gas (with a gas harvesting module), salvage debris and even put a mining laser on it to blow up empty asteroids cluttering your scan and scare of pesky pirates. And even though you can outfit other starships for asteroid mining too, a specialized miner is faster.
 
 So all in all, a miner is a decent first ship to built and it's not _that_ hard to craft.
+
+### Other ships
+A miner is cool but you'll need better ships. And lots of them. All of them are pretty interesting in their own right but a few stand out. 
+
+#### Solar carrier
+The solar carrier is a deceptively awesome ship. Unfortunately it can only be crafted on an orbital starship assembly station and with the stations setup as they currently are this means the only decent way of repairing it will be on the __amizeg__ platform in the __EXA__ system.
