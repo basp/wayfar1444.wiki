@@ -12,4 +12,4 @@ Other nets you can turn `on` are `critternet`, `griefnet`, `mailnet` and `comedy
 If you are in a corp you can use `corp your message here` to chat too. You can chat with your buddies this way but I'm sure they have told you about this already if you are in a corp. You can turn corpnet on and off by `corp on` and `corp off` and view history with `corp history`. However if you are in a corp and didn't know about this yet you should look at `corp` output more closely.
 
 #### News
-You can subscribe to a a few different kinds of mail collections. If you wanna be a good player type `@subscribe` an `@subscribe *name` on at least __*clp*__, __*bug__, __*ide__ and __*gr__.
+You can subscribe to a a few different kinds of mail collections. To get a list of all collections just do `@subscribe`. You probably want to `@subsribe on` at least __`*clp`__, __`*bug`__, __`*ide`__ and __`*gr`__.
