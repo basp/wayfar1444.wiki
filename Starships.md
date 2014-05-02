@@ -1,4 +1,4 @@
-Eventually you probably want to get into space and explore further. There are various ways to get yourself a starship: you could craft one, you could buy one or you could steal one perhaps. If you are just starting out I strongly recommend the first option: building the ship yourself. For this you will need a starship complex. Even if you can use somebody else's complex it's probably a good idea to set one up yourself too. 
+Eventually you probably want to get into space and explore further. There are various ways to get yourself a starship: you could craft one, you could buy one or you could steal one perhaps. If you are just starting out I strongly recommend the first option: building the ship yourself; for this you will need a starship complex. Even if you can use somebody else's complex it's probably a good idea to set one up yourself too. 
 
 ### Notes on starship complexes
 Don't forget to `configure` it to __private__ so only authorized people can land at it. You don't want a raiding party swooping down on your starship complex to blow it up and chop up all the ships you have in there.
@@ -8,10 +8,10 @@ Also, if you land at a starship complex that you are authorized on, you can `loa
 #### WARNING
 Make sure you really trust the controller (owner) of the starship complex if you decide to `load` your ship in there. If the owner decides to transfer control of the building to somebody else (or to the corp) then all ships inside will be transfered too. 
 
-So, be careful and move your personal fleet out of your complex before you transfer it to somebody else. The same thing is true for vehicles and garages and hangars. In fact, all transferable stuff inside the building will be transfered including any droids and what not.
+So, be careful and move your personal fleet out of your complex before you transfer it to somebody else. The same thing is true for vehicles and garages and hangars. In fact, all transferable stuff inside the building will be transferred including any droids and what not.
 
 ### Your first ship
-If you are reading this you might be wondering what ship to get? If you just wanna reroll for the student job you might go for a coffin but if you are serious about your first ship you should probably consider an asteroid miner. These ships are quite fast and currently have good scanning capability. They are very useful too: you can harvest asteroids, the precious prolium gas (with a gas harvesting module), salvage debris and even put a mining laser on it to blow up empty asteroids cluttering your scan and scare of pesky pirates. And even though you can outfit other starships for asteroid mining too, a specialized miner is faster.
+If you are reading this you might be wondering what ship to get. If you just wanna reroll for the student job you might go for a coffin but if you are serious about your first ship you should probably consider an asteroid miner. These ships are quite fast and currently have good scanning capability. They are very useful too: you can harvest asteroids, the precious prolium gas (with a gas harvesting module), salvage debris and even put a mining laser on it to blow up empty asteroids cluttering your scan and scare off pesky pirates. And even though you can outfit other starships for asteroid mining too, a specialized miner is faster.
 
 So all in all, a miner is a decent first ship to built and it's not _that_ hard to craft.
 
@@ -24,7 +24,7 @@ Some ships (and components) can only be crafted on an orbital starship assembly 
 #### Solar dropship
 The solar dropship is a humble craft. It looks innocent enough but has the potential for glorious grief. This ship will allow you to transport vehicles across space. It cannot do warp on its own and it can't do much else than transport vehicles but that is more than enough. Get one or more of these loaded up with vehicles and whatnot, dock them into a solar carrier, get some people together and you have yourself a warp capable invasion force.
 
-Or go the other way and go on a vehicle stealing expedition. Bring some extra fuel and `launch` from a carrier. Next, `land` on the planet and go `hack` some vehicles. Fly them back to where your dropship is and `load` them into it. Then `launch` the dropship and `dock` with your carrier again. Fly of to the nearest chop shop and `chop` those vehicles up. You can do this with starships too but you'll need a __carrier__ for that.
+Or go the other way and go on a vehicle stealing expedition. Bring some extra fuel and `launch` from a carrier. Next, `land` on the planet and go `hack` some vehicles. Fly them back to where your dropship is and `load` them into it. Then `launch` the dropship and `dock` with your carrier again. Fly off to the nearest chop shop and `chop` those vehicles up. You can do this with starships too but you'll need a __carrier__ for that.
 
 Even without warp capability you can transport vehicles across the galaxy and the ship is quite speedy. It's also pretty easy to build so after getting yourself a miner you might wanna make one (or two) of these puppies.
 
