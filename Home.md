@@ -9,4 +9,4 @@ If you just stumbled in here, are new and wanna play the game, you probably wann
 * [Vanity's guide](http://basp.github.io/2014/03/27/AI-opinionated-newbie-guide.html)
 * [Wired's notes](http://www.softcon.com/wayfar/)
 
-If you are already playing and want to contribute you'll need a http://github.com/ account and you'll be able to edit here and create pages here too.
+If you are already playing and want to contribute you'll need a http://github.com/ account to edit and create pages here.
