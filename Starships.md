@@ -1,6 +1,6 @@
-Eventually you probably want to get into space and explore further. There are various ways to get yourself a starship: you could craft one, you could buy one or you could steal one perhaps. If you are just starting out I strongly recommend the first option: building the ship yourself. For this you will need a starship complex. Even if you can use somebody else's complex it's probably a good idea to set one up yourself too. Don't forget to `configure` it to __private__ so only authorized people can land at it. 
+Eventually you probably want to get into space and explore further. There are various ways to get yourself a starship: you could craft one, you could buy one or you could steal one perhaps. If you are just starting out I strongly recommend the first option: building the ship yourself. For this you will need a starship complex. Even if you can use somebody else's complex it's probably a good idea to set one up yourself too. 
 
-Believe me, you don't want a raiding party swooping down on your starship complex to blow it up and chop up all the ships you have in there.
+Don't forget to `configure` it to __private__ so only authorized people can land at it. You don't want a raiding party swooping down on your starship complex to blow it up and chop up all the ships you have in there.
 
 Also, if you land at a starship complex that you are authorized on, you can `load starship into starship complex` to store it. If you leave it outside it will be much easier target for any hackers that might stumble upon your compound.
 
