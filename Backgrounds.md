@@ -1,7 +1,7 @@
 Below is an overview on the backgrounds currently in game and some advice on __when__ to do them and __how__ to complete them.
 
 #### Ranger
-You can `hunt`. Use this skill. Hunt 100 things and `kill` them.
+You can `hunt`. Use this skill. Hunt 100 things and `kill` them. Make sure to `loot` all the things you kill and store all the stuff into a container somewhere for later usage. Useful for some easy skill points with the __outdoor gourmet__ job.
 
 #### Botanist
 You start with some basic __exploration__ skills and need to `discover` botanic things. If you explore tiles that have structures or other persistent stuff your exploration progress will be saved. There is a `discover` timeout but this way you can explore a nice persistent area and make multiple `discover` rounds..
