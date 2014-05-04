@@ -19,7 +19,7 @@ This background grants 2 reroll points upon completion
 #### Serial killer
 "Serious mental illness has left you murderous. Although generally logical about your murders, occasional loss of impulse control could be a real threat."  
 Difficulty: moderate  
-Victory Requirements: Murder 25 real players.  
+Victory Requirements: Murder 25 player characters.  
 This background is unlocked after 10 reroll points.  
 This background grants 5 reroll points upon completion.  
 
