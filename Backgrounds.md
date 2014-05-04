@@ -12,7 +12,14 @@ You should consider taking this build a few times during your early career. You'
 You'll need to research artifacts. You can find these with exploration and discovery. So it's probably best if you do the botanist job a few times before doing this one if you want an easy `reroll`. There is a timeout involved with this job. Forgot how long.
 
 #### Hacker
-This background is unlocked after 5 reroll points.
 You'll need to hack things. Ships, control pads, building AI, anything. Hack all and everything. Just hack 25 things.
+This background is unlocked after 5 reroll points.
+This background grants 2 reroll points upon completion
 
+#### Serial killer
+"Serious mental illness has left you murderous. Although generally logical about your murders, occasional loss of impulse control could be a real threat."
+Difficulty: moderate
+Victory Requirements: Murder 25 real players.
+This background is unlocked after 10 reroll points. 
+This background grants 5 reroll points upon completion.
 #### TODO
