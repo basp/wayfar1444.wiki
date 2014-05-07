@@ -4,7 +4,7 @@ Welcome to the Wayfar1444 wiki, a wiki [obvs] for the text-based scifi game, Way
 
 Here, you'll find lots of useful stuffs, like [guides!](http://wayfar1444.com/index.php?page=display_item&item=35179) and [notes!](http://www.softcon.com/wayfar/). Please, try to contain your excitement. We're only just [getting started](https://github.com/basp/wayfar1444/wiki/Getting-started). _Teehee, see what I did there?_ (8<
 
-**If you** are already playing and want to contribute, then you'll need a http://github.com account to edit and create pages here.
+**If you** are already playing and want to contribute, then you'll need a [github](http://github.com) account to do so. It's almost as easy as me. I mean. Um.
 
 ### Pointers
 Below is a general overview of pointers/milestones that I recommend while you learn and progress in the game. Note that it is not intended that you do all these things on a single build, just spread them out over multiple rerolls. This is more or less intended as a general guideline for progression if you have no clue where to start or what to do next.
