@@ -1,7 +1,10 @@
-Welcome to the wayfar1444 wiki!
+Welcome to the Wayfar1444 wiki, a wiki [obvs] for the text-based scifi game, Wayfar1444 [also obvs, but hey, semantics, right?].
 
-If you just stumbled in here, are new and wanna play the game, you might want to check out:
-* [The Official Wayfar1444 website](http://wayfar1444.com/index.php)
+If you ...
+* stumbled in here by some sort of coincidence
+or
+* were directed here by the [The Official Wayfar1444 website](http://wayfar1444.com/index.php) or a player
+
 * [The guides section on the official website](http://wayfar1444.com/index.php?page=display_item&item=35179)
 * [Averitti's guide](https://sites.google.com/site/accordingtomariah/) 
 * [Wired's notes](http://www.softcon.com/wayfar/)
