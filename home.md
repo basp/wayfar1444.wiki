@@ -1,17 +1,10 @@
 Welcome to the Wayfar1444 wiki, a wiki [obvs] for the text-based scifi game, Wayfar1444 [also obvs, but hey, semantics, right?].
 
-If you ...
-* stumbled in here by some sort of coincidence
-or
-* were directed here by the [The Official Wayfar1444 website](http://wayfar1444.com/index.php) or a player
+**If you** stumbled in here by some sort of coincidence and/or were directed here by the [The Official Wayfar1444 website](http://wayfar1444.com/index.php) and/or a player, then don't be scared. You're safe here. Maybe.
 
-* [The guides section on the official website](http://wayfar1444.com/index.php?page=display_item&item=35179)
-* [Averitti's guide](https://sites.google.com/site/accordingtomariah/) 
-* [Wired's notes](http://www.softcon.com/wayfar/)
+Here, you'll find lots of useful stuffs, like [guides!](http://wayfar1444.com/index.php?page=display_item&item=35179) and [notes!](http://www.softcon.com/wayfar/). Please, try to contain your excitement. We're only just [getting started](https://github.com/basp/wayfar1444/wiki/Getting-started) (8~~
 
-And also [getting started](https://github.com/basp/wayfar1444/wiki/Getting-started) of course.
-
-If you are already playing and want to contribute you'll need a http://github.com account to edit and create pages here.
+**If you** are already playing and want to contribute, then you'll need a http://github.com account to edit and create pages here.
 
 ### Pointers
 Below is a general overview of pointers/milestones that I recommend while you learn and progress in the game. Note that it is not intended that you do all these things on a single build, just spread them out over multiple rerolls. This is more or less intended as a general guideline for progression if you have no clue where to start or what to do next.
