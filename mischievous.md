@@ -1,19 +1,20 @@
-Because I don't know how to spell miscellaneous .. I stole this from the homepage; Vanity wrote it, which means I'm not familiar with its contents at all, so if the following text somehow causes harm, blame her, not me. 
+> Because I don't know how to spell miscellaneous .. I stole this from the homepage; Vanity wrote it, which means I'm not familiar with its contents at all, so if the following text somehow causes harm, blame her, not me.
+_______________
 
-### POINTERS.
-Below is a general overview of pointers/milestones that I recommend while you learn and progress in the game. Note that it is not intended that you do all these things on a single build, just spread them out over multiple rerolls. This is more or less intended as a general guideline for progression if you have no clue where to start or what to do next.
+### POINTERS, TIPS & OTHER MISCHIEVOUS SH!T.
+This is more or less intended as a general guideline for progression if you have no clue where to start or what to do next.
 
-* Love the datapad that you're given upon spawning; as you can `lookup something with datapad` and it will tell you how/what tool you'll need, in order to make the item/product/etc. Be sure to remember that you can use generic queries .. whatever the hell that means. Ooo, oo, and note also that you don't have to `lookup adaptive-phase fabric with datapad`. Instead, you can make it easier on yourself by typing `lookup fab with datapad`. Unless, you know, you're a masochist and enjoy a painful existance.
+* **Love the datapad that you're given upon spawning**, 'cause you can `lookup something with datapad` and it will tell you how/what tool you'll need, in order to make the item/product/etc. Be sure to remember that you can use generic queries .. whatever the hell that means. Ooo, oo, and note also that you don't have to `lookup adaptive-phase fabric with datapad`. Instead, you can make it easier on yourself by typing `lookup fab with datapad`. Unless, you know, you're a masochist and enjoy a painful existance.
 
-* Build shipping containers and use them to organize your things; shipping containers require only 8 inert metal (and you can find this almost everywhere) and can be conveniently labeled to keep them apart if you have multiple in a single room.
+* **Build shipping containers and use them to organize your things**. Shipping containers require only 8 inert metal (a resource you can find almost everywhere and anywhere), and can be conveniently labeled to keep them apart if you have multiple in a single room.
 
-* Craft the advanced structure tool, you will need this to create better buildings. For example the ranch. 
+* Craft the advanced structure tool. you will need this to create better buildings. For example the ranch. 
 
 * Craft a ranch. Only scrubs live in a prefab starter house. Build the shelter for the quick skillpoints and build a real house as soon as possible.
 
-* Setup a lab so you can build the advanced equipment workstation this will also provide you with a place where you can research artifacts.
+* Set up a lab so you can build the advanced equipment workstation this will also provide you with a place where you can research artifacts.
 
-* Get better harvesting tools, this will save you a lot of time.  
+* Get better harvesting tools. 
 
 * Build a starship complex, you'll need this to get spaceborn.
 
