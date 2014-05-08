@@ -6,4 +6,5 @@ Welcome to the Wayfar1444 wiki, a wiki [obvs] for the text-based scifi game, Way
 Here, you'll find lots of useful stuffs, like [guides!](http://wayfar1444.com/index.php?page=display_item&item=35179) and [notes!](http://www.softcon.com/wayfar/) Please, try to contain your excitement. We're only just [getting started](https://github.com/basp/wayfar1444/wiki/Getting-started). _Teehee, see what I did there?_ (8<
 
 **If you** are already playing and want to contribute, then you'll need a [github](http://github.com) account to do so. It's almost as easy as me. I mean. Um.
+_______
 
